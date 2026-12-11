@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the dataset paper."
+title: "EPIC Toolbox"
+type: software
+authors:
+  - given-names: Sunho
+    family-names: Park
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/sunnypark12/EPIC_Toolbox_Public"
+references:
+  - type: article
+    title: "A multimodal lower-limb biomechanics and wearable-sensor dataset of stroke survivors performing activities of daily living, with clinical assessments and machine-learning benchmarks"
+    authors:
+      - given-names: Dongho
+        family-names: Park
+      - given-names: Yash
+        family-names: Mhaskar
+      - given-names: Keya
+        family-names: Ghonasgi
+      - given-names: Hangyeol
+        family-names: Song
+      - given-names: Sunho
+        family-names: Park
+      - given-names: Jayoung
+        family-names: Choi
+      - given-names: Trisha
+        family-names: Kesar
+      - given-names: Gregory
+        family-names: Sawicki
+      - given-names: Taryn
+        family-names: Harvey
+      - given-names: Kinsey
+        family-names: Herrin
+      - given-names: Aaron
+        family-names: Young

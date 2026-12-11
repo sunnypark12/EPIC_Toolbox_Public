@@ -1,0 +1,84 @@
+EPIC TOOLBOX FOR CLINICIANS
+===========================
+
+For research only. This is not a medical device, and its scores are not a
+diagnosis.
+
+Keep this folder inside the toolbox. It runs the main toolbox code and does not
+work on its own.
+
+
+ONE-TIME SETUP
+--------------
+1. Install Python 3.12 or newer from python.org.
+2. Open Terminal (Mac, Linux) or Git Bash (Windows).
+3. Type "cd ", drag the Commands folder into the window, and press Enter.
+4. Run:   ./Install.sh
+5. Run:   ./Test_Installation.sh      (made-up data, takes a minute)
+
+
+EVERY TIME
+----------
+1. Open Settings.sh in a text editor. Set the data folder, person and task. Save.
+2. In the Commands folder, run one of the commands below.
+
+You can also give the person and task directly, without editing Settings.sh:
+      ./Calculate_GDI.sh ST04 normal_walk_1_0-3
+
+  ./Check_Data.sh               Is the data complete and in sync? Run this first.
+
+  SCORES
+  ./Calculate_GDI.sh            Gait deviation, from joint angles and from moments
+  ./Calculate_MGS.sh            Multifeature gait score, from your gait mat data
+  ./Assess_Fall_Risk.sh         Fall-risk indicators
+  ./Calculate_Joint_Power.sh    Joint power and work
+
+  FIGURES
+  ./Compare_Groups.sh           Able-bodied, paretic and non-paretic in one figure
+  ./Plot_Stroke_All_Sensors.sh  Every signal over the gait cycle
+  ./Plot_Stroke_Individual.sh   Signals over time
+  ./Plot_Moment.sh              Joint moments
+  ./Inter_Subject_Analysis.sh   Average across people
+  ./Intra_Subject_Analysis.sh   Average across one person's tasks
+  ./Interactive_Analysis.sh     Averages, by answering questions
+
+In the plot windows, hover to read values, scroll to move along, click a panel to
+enlarge it, and press Save. Figures go to the "Outputs" folder of the toolbox.
+
+
+USING YOUR OWN GAIT MAT DATA
+----------------------------
+The dataset has no gait mat files, so the gait score (MGS) uses yours. Export each
+walk from PKMAS as .txt and give every person their own folder:
+
+      my_gait_mat/
+          patient/            walk1.txt  walk2.txt  walk3.txt
+          healthy/
+              person1/        walk1.txt  walk2.txt
+              person2/        ...
+
+In Settings.sh, set WALKWAY_PATIENT to the patient folder and WALKWAY_HEALTHY to the
+healthy folder. Walks of one person are averaged for you.
+
+The score needs at least 5 healthy people, ideally of similar age and walking under
+the same conditions. Without them you still get the patient's measurements.
+
+PKMAS exports contain the person's name and test date. Do not share them.
+
+WALKWAY_PATIENT must belong to the person in SUBJECT when you run Assess_Fall_Risk.sh.
+
+
+READING THE SCORES
+------------------
+"NEEDS ADDITIONAL DATA" means the score was not calculated. The lines below it
+say what to add. It does not mean the result is normal.
+
+Gait deviation index   Able-bodied people average 100, and about two in three are
+                       between 90 and 110. Lower is further from them. Do not
+                       compare it with published GDI values.
+
+Gait score (MGS)       0 to 10. 10 means exactly average. A typical healthy person
+                       scores about 5 to 7.5, not 10.
+
+Fall-risk indicators   Each one is compared with a published cut-off or with the
+                       able-bodied group. No flags does not mean low risk.

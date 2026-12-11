@@ -1,0 +1,7 @@
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+matplotlib>=3.9
+PySide6-Essentials>=6.7  # plot windows
+# Optional, only for Utilities/C3D_Converter.py: ezc3d
+# Optional, to run the tests: pytest

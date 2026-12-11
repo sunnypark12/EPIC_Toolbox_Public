@@ -1,0 +1,25 @@
+# Participant data: never publish it with the code
+Processed_Data/
+GaitMatData/
+*.c3d
+*.trc
+*.mot
+*.sto
+*.csv
+
+# Generated files
+Outputs/
+Synthetic_Data/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Local working documents
+*.docx
